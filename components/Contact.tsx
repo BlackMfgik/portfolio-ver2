@@ -30,16 +30,15 @@ export default function Contact() {
         <h2
           className="font-sans font-extrabold text-[clamp(36px,5vw,64px)] leading-[0.88] tracking-[-3px] uppercase mb-7 max-[900px]:text-[clamp(26px,8.5vw,40px)] max-[900px]:tracking-[-2px]"
         >
-          <BlackHoleText text="Let's build" />
+          <BlackHoleText text="Open to work" />
           <br />
-          <BlackHoleText text="something" className="text-ghost" />{" "}
-          <BlackHoleText text="together" />
+          <BlackHoleText text="Full-time" className="text-ghost" />{" "}
+          <BlackHoleText text="& freelance" />
         </h2>
 
-        <p className="font-sans text-[15px] leading-[1.7] tracking-[-0.2px] text-txt-muted mb-[52px]">
-          Open for collaborations, freelance projects, and interesting
-          opportunities. Let&apos;s discuss how I can help bring your ideas to
-          life.
+        <p className="font-sans text-[15px] leading-[1.7] text-txt-muted mb-12">
+          Looking for a full-time role in a product team or a freelance
+          project with a clear scope. Remote, from Cherkasy, Ukraine.
         </p>
 
         <div className="flex justify-center gap-6 flex-wrap max-[900px]:flex-col max-[900px]:items-center">

@@ -102,7 +102,7 @@ export default function Experience() {
                   {points.map((point) => (
                     <li
                       key={point}
-                      className="relative pl-5 font-sans text-[14.5px] leading-[1.7] tracking-[-0.2px]"
+                      className="relative pl-5 font-sans text-[15px] leading-[1.7]"
                       style={{ color: "var(--color-txt-skill-desc)" }}
                     >
                       <span className="absolute left-0 top-[0.8em] w-2 h-px bg-accent" />
@@ -114,7 +114,7 @@ export default function Experience() {
                   {stack.map((tag) => (
                     <span
                       key={tag}
-                      className="font-mono text-[9px] tracking-[2px] uppercase text-txt-muted px-[14px] py-[7px] border border-line rounded-full"
+                      className="font-mono text-[9px] tracking-[2px] uppercase text-txt-muted px-3 py-2 border border-line rounded-full"
                     >
                       <BlackHoleText text={tag} />
                     </span>

@@ -24,18 +24,18 @@ export default function About() {
           <h2
             className="font-sans font-bold text-[42px] leading-[0.9] tracking-[-2px] uppercase mb-9 max-[900px]:text-[32px] max-[900px]:tracking-[-1.5px]"
           >
-            <BlackHoleText text="Building" />{" "}
-            <BlackHoleText text="digital" className="text-accent" />
+            <BlackHoleText text="Empty repo" />
             <br />
-            <BlackHoleText text="experiences" />
+            <BlackHoleText text="to" className="text-accent" />{" "}
+            <BlackHoleText text="production" />
           </h2>
-          <p className="font-sans text-[15px] leading-[1.7] tracking-[-0.2px] text-txt-muted mb-5">
+          <p className="font-sans text-[15px] leading-[1.7] text-txt-muted mb-5">
             Fullstack developer from Cherkasy, Ukraine, writing code since
             2024. I take a product from an
             empty repository to production: database schema, REST API,
             integrations, responsive UI, deployment.
           </p>
-          <p className="font-sans text-[15px] leading-[1.7] tracking-[-0.2px] text-txt-muted">
+          <p className="font-sans text-[15px] leading-[1.7] text-txt-muted">
             I&apos;ve built commercial projects for clients — a food ordering
             platform with online payments and a verification system for a
             Minecraft network with Discord, Telegram and a custom Java plugin.

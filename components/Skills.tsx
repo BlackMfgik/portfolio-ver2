@@ -146,7 +146,7 @@ function CategoryBlock({
             <span className="font-mono text-[13px] tracking-[1px] text-txt-muted opacity-60 block mb-3">
               <BlackHoleText text={card.icon} />
             </span>
-            <div className="font-sans font-bold text-[17px] tracking-[-0.3px] uppercase text-txt mb-2">
+            <div className="font-sans font-bold text-[17px] uppercase text-txt mb-2">
               <BlackHoleText text={card.name} />
             </div>
             <div
@@ -170,7 +170,7 @@ export default function Skills() {
     >
       <div className="section-number">003</div>
       <div className="section-label reveal">
-        <BlackHoleText text="Tech Stack" />
+        <BlackHoleText text="Skills" />
       </div>
       <div className="max-w-[1200px] mx-auto">
         <div className="reveal mb-20 max-[900px]:mb-12">
@@ -184,7 +184,7 @@ export default function Skills() {
           </h2>
           <p className="font-mono text-[13px] text-txt-muted leading-[1.9] max-w-[500px]">
             Building production fullstack applications with these technologies.
-            Every tool used in real projects — no tutorial-only skills.
+            Every one of them is used in real projects.
           </p>
         </div>
 

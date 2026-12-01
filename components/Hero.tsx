@@ -36,7 +36,7 @@ export default function Hero() {
         </h1>
 
         <p
-          className="font-sans text-[15px] leading-[1.7] tracking-[-0.3px] text-txt-muted max-w-[460px] mb-14 max-[900px]:mx-auto"
+          className="font-sans text-[15px] leading-[1.7] text-txt-muted max-w-[460px] mb-14 max-[900px]:mx-auto"
           style={{
             animation: "fadeUp 1s cubic-bezier(0.2,0.7,0.2,1) 0.6s both",
           }}
@@ -79,7 +79,7 @@ export default function Hero() {
       <div className="flex items-center justify-center relative overflow-hidden max-[900px]:hidden" />
 
       <div className="absolute bottom-9 left-10 right-10 flex justify-between font-mono text-[10px] tracking-[3px] uppercase text-txt-muted z-[2] max-[900px]:left-5 max-[900px]:right-5 max-[900px]:bottom-5">
-        <div>Handcrafted with precision</div>
+        <div>Cherkasy, Ukraine · Remote</div>
         <div>© 2026</div>
       </div>
     </section>

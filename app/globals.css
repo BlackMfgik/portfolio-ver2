@@ -782,7 +782,7 @@ body {
 .hero-cta {
   display: inline-flex;
   align-items: center;
-  gap: 14px;
+  gap: 12px;
   width: fit-content;
   font-family: var(--font-syne), sans-serif;
   font-size: 11px;
@@ -793,7 +793,10 @@ body {
   color: var(--color-txt);
   padding: 18px 36px;
   border: 1px solid var(--color-line);
-  transition: all 0.5s cubic-bezier(0.2, 0.7, 0.2, 1);
+  transition:
+    color 0.3s cubic-bezier(0.2, 0.7, 0.2, 1),
+    background-color 0.3s cubic-bezier(0.2, 0.7, 0.2, 1),
+    border-color 0.3s cubic-bezier(0.2, 0.7, 0.2, 1);
 }
 .hero-cta .arrow {
   transition: transform 0.4s ease;
@@ -802,7 +805,6 @@ body {
   background: var(--color-txt);
   color: var(--color-bg);
   border-color: var(--color-txt);
-  letter-spacing: 4px;
 }
 .hero-cta:hover .arrow {
   transform: translateX(6px);
@@ -1013,13 +1015,15 @@ body {
   padding: 18px 36px;
   border: 1px solid var(--color-line);
   border-radius: 100px;
-  transition: all 0.5s cubic-bezier(0.2, 0.7, 0.2, 1);
+  transition:
+    color 0.3s cubic-bezier(0.2, 0.7, 0.2, 1),
+    background-color 0.3s cubic-bezier(0.2, 0.7, 0.2, 1),
+    border-color 0.3s cubic-bezier(0.2, 0.7, 0.2, 1);
 }
 .contact-pill:hover {
   background: var(--color-txt);
   color: var(--color-bg);
   border-color: var(--color-txt);
-  letter-spacing: 4px;
 }
 
 @media (max-width: 900px) {

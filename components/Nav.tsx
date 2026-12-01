@@ -540,10 +540,10 @@ export default function Nav({
             className="flex flex-col justify-center items-end gap-1.5 w-10 h-10 bg-transparent border-0 p-1"
           >
             <span
-              className={`block h-px bg-txt-muted transition-all duration-300 ${menuOpen ? "w-6 rotate-45 translate-y-[7px]" : "w-6"}`}
+              className={`block h-px bg-txt-muted transition-[width,transform] duration-300 ${menuOpen ? "w-6 rotate-45 translate-y-[7px]" : "w-6"}`}
             />
             <span
-              className={`block h-px bg-txt-muted transition-all duration-300 ${menuOpen ? "w-6 -rotate-45 -translate-y-[3px]" : "w-4"}`}
+              className={`block h-px bg-txt-muted transition-[width,transform] duration-300 ${menuOpen ? "w-6 -rotate-45 -translate-y-[3px]" : "w-4"}`}
             />
           </button>
         </div>
