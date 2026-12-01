@@ -11,7 +11,7 @@ interface Engagement {
 const engagements: Engagement[] = [
   {
     title: "Okrip World",
-    client: "Ukrainian Minecraft network, 3 servers",
+    client: "Ukrainian Minecraft network · 3 servers",
     period: "2026",
     points: [
       "Built the website and a player verification system: Discord OAuth → application with Minecraft nickname → moderation in Telegram → whitelist on the game server.",
@@ -31,7 +31,7 @@ const engagements: Engagement[] = [
   },
   {
     title: "Come By Shop",
-    client: "Food ordering platform, Ukraine",
+    client: "Food ordering platform · Ukraine",
     period: "2025",
     points: [
       "Delivered a full food e-commerce product: menu, combos, cart, user accounts and an admin panel.",
@@ -57,11 +57,11 @@ export default function Experience() {
       className="relative py-[140px] px-10 z-[1] max-[900px]:py-[100px] max-[900px]:px-5"
     >
       <div className="section-number">002</div>
-      <div className="section-label">
+      <div className="section-label reveal">
         <BlackHoleText text="Experience" />
       </div>
       <div className="max-w-[1200px] mx-auto">
-        <div className="mb-16 max-[900px]:mb-10">
+        <div className="reveal mb-16 max-[900px]:mb-10">
           <h2
             className="font-sans font-extrabold text-[clamp(36px,5vw,64px)] leading-[0.9] tracking-[-2px] uppercase mb-6 max-[900px]:text-[clamp(26px,8.5vw,40px)]"
           >
@@ -70,12 +70,12 @@ export default function Experience() {
             <BlackHoleText text="Fullstack" className="text-ghost" />{" "}
             <BlackHoleText text="Developer" />
           </h2>
-          <p className="font-sans text-[15px] text-txt-muted">
-            2025 to present, remote, commercial projects for clients
+          <p className="font-mono text-[11px] tracking-[3px] uppercase text-txt-muted">
+            2025 — Present · Remote · Commercial projects for clients
           </p>
         </div>
 
-        <div className="border-t border-line">
+        <div className="reveal border-t border-line">
           {engagements.map(({ title, client, period, points, stack }) => (
             <article
               key={title}
@@ -83,7 +83,7 @@ export default function Experience() {
               style={{ gridTemplateColumns: "minmax(0, 1fr) minmax(0, 2fr)" }}
             >
               <div>
-                <div className="font-mono text-[13px] tabular-nums text-accent mb-4">
+                <div className="font-mono text-[10px] tracking-[3px] uppercase text-accent mb-4">
                   <BlackHoleText text={period} />
                 </div>
                 <h3
@@ -92,7 +92,7 @@ export default function Experience() {
                 >
                   <BlackHoleText text={title} />
                 </h3>
-                <div className="font-sans text-[14px] leading-[1.6] text-txt-muted">
+                <div className="font-mono text-[11px] leading-[1.6] tracking-[0.3px] text-txt-muted">
                   {client}
                 </div>
               </div>
@@ -110,9 +110,16 @@ export default function Experience() {
                     </li>
                   ))}
                 </ul>
-                <p className="font-sans text-[13px] leading-[1.6] text-txt-muted">
-                  {stack.join(", ")}
-                </p>
+                <div className="flex flex-wrap gap-2">
+                  {stack.map((tag) => (
+                    <span
+                      key={tag}
+                      className="font-mono text-[9px] tracking-[2px] uppercase text-txt-muted px-3 py-2 border border-line rounded-full"
+                    >
+                      <BlackHoleText text={tag} />
+                    </span>
+                  ))}
+                </div>
               </div>
             </article>
           ))}

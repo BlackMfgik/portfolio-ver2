@@ -100,13 +100,13 @@ function ProjectCard({
         </div>
 
         <div className="project-slide-body flex flex-col flex-1 min-h-0 px-9 pt-7 pb-8 gap-4 max-[900px]:px-6 max-[900px]:pt-6 max-[900px]:pb-7">
-          <div className="flex justify-between items-start font-mono text-[13px] tabular-nums text-txt-muted">
+          <div className="flex justify-between items-start font-mono text-[10px] tracking-[3px] uppercase text-txt-muted">
             <span className="flex items-center gap-4">
               <span className="text-accent">
                 <BlackHoleText text={index} />
               </span>
               {commercial && (
-                <span className="font-sans text-txt">
+                <span className="px-3 py-1 -my-1 border border-line rounded-full text-txt">
                   <BlackHoleText text="Commercial" />
                 </span>
               )}
@@ -133,9 +133,16 @@ function ProjectCard({
           </div>
 
           {tags && tags.length > 0 && (
-            <p className="-mt-6 max-[900px]:mt-0 font-sans text-[13px] text-txt-muted">
-              {tags.join(", ")}
-            </p>
+            <div className="flex flex-wrap gap-2 -mt-6 max-[900px]:mt-0">
+              {tags.map((tag) => (
+                <span
+                  key={tag}
+                  className="font-mono text-[9px] tracking-[2px] uppercase text-txt-muted px-3 py-2 border border-line rounded-full"
+                >
+                  <BlackHoleText text={tag} />
+                </span>
+              ))}
+            </div>
           )}
         </div>
       </div>
@@ -416,8 +423,8 @@ export default function Projects() {
       className="relative z-[1] min-h-screen flex flex-col justify-center py-[100px] max-[900px]:py-[80px]"
     >
       <div className="section-number px-10 max-[900px]:px-5">004</div>
-      <div className="section-label px-10 max-[900px]:px-5">
-        <BlackHoleText text="Selected work" />
+      <div className="section-label reveal px-10 max-[900px]:px-5">
+        <BlackHoleText text="Selected Work" />
       </div>
 
       <div ref={viewportRef} className="projects-viewport">
@@ -435,7 +442,7 @@ export default function Projects() {
       </div>
 
       <div className="projects-scroll-meta px-10 max-[900px]:px-5">
-        <span className="font-sans text-[13px] text-txt-muted">
+        <span className="font-mono text-[10px] tracking-[3px] uppercase text-txt-muted">
           <span className="max-[900px]:hidden">
             <BlackHoleText text="Scroll to explore" />
           </span>

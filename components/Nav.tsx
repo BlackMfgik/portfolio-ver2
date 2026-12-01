@@ -509,7 +509,7 @@ export default function Nav({
   return (
     <>
       <nav
-        className="fixed top-0 left-0 right-0 z-[100] px-10 py-7 flex justify-between items-center font-sans text-[13px] text-txt-muted max-[900px]:px-5 max-[900px]:py-5"
+        className="fixed top-0 left-0 right-0 z-[100] px-10 py-7 flex justify-between items-center font-mono text-[10px] tracking-[3px] uppercase text-txt-muted max-[900px]:px-5 max-[900px]:py-5"
         style={{
           background: "linear-gradient(to bottom, #0a0a0a 50%, transparent)",
         }}
@@ -525,6 +525,7 @@ export default function Nav({
             </Link>
           ))}
           {renderMiniPlayer()}
+          <div className="w-12 h-px bg-current opacity-25" />
           <Link href="#contact" className="nav-link">
             <BlackHoleText text="Contact" />
           </Link>
@@ -557,12 +558,14 @@ export default function Nav({
         style={{ background: "rgba(10,10,10,0.97)" }}
       >
         {[...navLinks, { href: "#contact", label: "Contact" }].map(
-          ({ href, label }) => (
+          ({ href, label }, i) => (
             <Link
               key={label}
               href={href}
               onClick={() => setMenuOpen(false)}
-              className="font-sans text-[20px] text-txt-muted no-underline py-5 w-full text-center hover:text-txt transition-colors duration-200"
+              className={`font-mono text-[11px] tracking-[5px] uppercase text-txt-muted no-underline py-7 w-full text-center border-b border-line hover:text-txt hover:bg-surface transition-colors duration-200 ${
+                i === 0 ? "border-t border-line" : ""
+              }`}
             >
               <BlackHoleText text={label} />
             </Link>

@@ -23,10 +23,10 @@ export default function Contact() {
       className="relative py-[140px] px-10 z-[1] max-[900px]:py-[100px] max-[900px]:px-5"
     >
       <div className="section-number">005</div>
-      <div className="section-label">
+      <div className="section-label reveal">
         <BlackHoleText text="Contact" />
       </div>
-      <div className="max-w-[800px] mx-auto text-center">
+      <div className="max-w-[800px] mx-auto text-center reveal">
         <h2
           className="font-sans font-extrabold text-[clamp(36px,5vw,64px)] leading-[0.88] tracking-[-3px] uppercase mb-7 max-[900px]:text-[clamp(26px,8.5vw,40px)] max-[900px]:tracking-[-2px]"
         >
@@ -41,14 +41,14 @@ export default function Contact() {
           project with a clear scope. Remote, from Cherkasy, Ukraine.
         </p>
 
-        <div className="flex justify-center gap-x-8 gap-y-4 flex-wrap">
+        <div className="flex justify-center gap-6 flex-wrap max-[900px]:flex-col max-[900px]:items-center">
           {contactLinks.map(({ label, href, external }) => (
             <a
               key={label}
               href={href}
               target={external ? "_blank" : undefined}
               rel={external ? "noopener noreferrer" : undefined}
-              className="contact-link"
+              className="contact-pill"
             >
               <BlackHoleText text={label} />
             </a>
