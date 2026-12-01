@@ -109,11 +109,11 @@ export default function Experience() {
                     </li>
                   ))}
                 </ul>
-                <div className="flex flex-wrap gap-2">
+                <div className="flex flex-wrap gap-x-5 gap-y-2">
                   {stack.map((tag) => (
                     <span
                       key={tag}
-                      className="font-mono text-[9px] tracking-[2px] uppercase text-txt-muted px-3 py-2 border border-line"
+                      className="font-mono text-[9px] tracking-[2px] uppercase text-txt-muted"
                     >
                       <BlackHoleText text={tag} />
                     </span>

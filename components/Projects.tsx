@@ -106,7 +106,7 @@ function ProjectCard({
                 <BlackHoleText text={index} />
               </span>
               {commercial && (
-                <span className="px-3 py-1 -my-1 border border-line text-txt">
+                <span className="text-txt">
                   <BlackHoleText text="Commercial" />
                 </span>
               )}
@@ -133,11 +133,11 @@ function ProjectCard({
           </div>
 
           {tags && tags.length > 0 && (
-            <div className="flex flex-wrap gap-2 -mt-6 max-[900px]:mt-0">
+            <div className="flex flex-wrap gap-x-5 gap-y-2 -mt-6 max-[900px]:mt-0">
               {tags.map((tag) => (
                 <span
                   key={tag}
-                  className="font-mono text-[9px] tracking-[2px] uppercase text-txt-muted px-3 py-2 border border-line"
+                  className="font-mono text-[9px] tracking-[2px] uppercase text-txt-muted"
                 >
                   <BlackHoleText text={tag} />
                 </span>
