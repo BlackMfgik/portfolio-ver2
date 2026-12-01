@@ -2,7 +2,7 @@ import BlackHoleText from "@/components/BlackHoleText";
 
 interface Engagement {
   title: string;
-  client: string;
+  client: string[];
   period: string;
   points: string[];
   stack: string[];
@@ -11,7 +11,7 @@ interface Engagement {
 const engagements: Engagement[] = [
   {
     title: "Okrip World",
-    client: "Ukrainian Minecraft network · 3 servers",
+    client: ["Ukrainian Minecraft network", "3 servers"],
     period: "2026",
     points: [
       "Built the website and a player verification system: Discord OAuth → application with Minecraft nickname → moderation in Telegram → whitelist on the game server.",
@@ -31,7 +31,7 @@ const engagements: Engagement[] = [
   },
   {
     title: "Come By Shop",
-    client: "Food ordering platform · Ukraine",
+    client: ["Food ordering platform", "Ukraine"],
     period: "2025",
     points: [
       "Delivered a full food e-commerce product: menu, combos, cart, user accounts and an admin panel.",
@@ -69,8 +69,10 @@ export default function Experience() {
             <BlackHoleText text="Fullstack" className="text-ghost" />{" "}
             <BlackHoleText text="Developer" />
           </h2>
-          <p className="font-mono text-[11px] tracking-[3px] uppercase text-txt-muted">
-            2025 — Present · Remote · Commercial projects for clients
+          <p className="font-mono text-[11px] tracking-[3px] uppercase text-txt-muted flex flex-wrap gap-x-6 gap-y-2">
+            <span>2025 — Present</span>
+            <span>Remote</span>
+            <span>Commercial projects for clients</span>
           </p>
         </div>
 
@@ -91,8 +93,10 @@ export default function Experience() {
                 >
                   <BlackHoleText text={title} />
                 </h3>
-                <div className="font-mono text-[11px] leading-[1.6] tracking-[0.3px] text-txt-muted">
-                  {client}
+                <div className="font-mono text-[11px] leading-[1.6] tracking-[0.3px] text-txt-muted flex flex-wrap gap-x-4">
+                  {client.map((part) => (
+                    <span key={part}>{part}</span>
+                  ))}
                 </div>
               </div>
 
