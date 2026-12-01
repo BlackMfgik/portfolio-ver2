@@ -55,8 +55,7 @@ const projects: Project[] = [
       "Store for gaming mousepads and glides on Next.js 16: Neon PostgreSQL catalog, cart with Zustand, live stock sync via TanStack Query.",
     tags: ["Next.js 16", "Neon", "Zustand", "TanStack Query", "Tailwind 4"],
     href: "https://nami.wtf",
-    image:
-      "https://res.cloudinary.com/dk9yjgta3/image/upload/f_auto/q_auto/Screenshot_2026-08-28_001122_rzff0g.png",
+    image: "/projects/nami-gear.webp",
   },
 ];
 
