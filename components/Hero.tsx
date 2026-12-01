@@ -9,24 +9,19 @@ export default function Hero() {
     >
       <div
         className="flex flex-col justify-center z-[2] pl-10 max-[900px]:pl-0 max-[900px]:items-center"
+        style={{ animation: "fadeUp 0.8s cubic-bezier(0.2,0.7,0.2,1) 0.2s both" }}
       >
         <div
-          className="font-mono text-[10px] tracking-[3px] uppercase text-txt-muted mb-8"
-          style={{
-            animation: "fadeUp 1s cubic-bezier(0.2,0.7,0.2,1) 0.2s both",
-          }}
+          className="font-sans text-[15px] text-txt-muted mb-8"
         >
-          Fullstack Developer
+          Fullstack developer
         </div>
 
         <h1
           className="font-sans font-extrabold text-[clamp(44px,7vw,96px)] leading-[0.88] tracking-[-3px] uppercase text-txt mb-5 max-[900px]:text-[clamp(36px,12.5vw,56px)]"
-          style={{
-            animation: "fadeUp 1s cubic-bezier(0.2,0.7,0.2,1) 0.4s both",
-          }}
         >
           <span className="sr-only">
-            Aokigahara — Fullstack Developer
+            Aokigahara — Fullstack developer
           </span>
           <span aria-hidden="true">
             <BlackHoleText text={"!A\u00f8ki"} />
@@ -37,29 +32,20 @@ export default function Hero() {
 
         <p
           className="font-sans text-[15px] leading-[1.7] text-txt-muted max-w-[460px] mb-14 max-[900px]:mx-auto"
-          style={{
-            animation: "fadeUp 1s cubic-bezier(0.2,0.7,0.2,1) 0.6s both",
-          }}
         >
           I build fullstack applications — from database schema and REST API to
-          responsive UI. Shipping commercial projects for real clients since
+          responsive UI. Shipping commercial projects for clients since
           2025.
         </p>
 
         <div
-          className="font-mono text-[10px] tracking-[3px] uppercase text-txt-muted mb-10 -mt-6"
-          style={{
-            animation: "fadeUp 1s cubic-bezier(0.2,0.7,0.2,1) 0.7s both",
-          }}
+          className="font-sans text-[13px] text-txt-muted mb-10 -mt-6"
         >
-          Open to work · Full-time &amp; freelance · Remote
+          Open to full-time and freelance work, remote
         </div>
 
         <div
           className="flex flex-wrap gap-4 max-[900px]:justify-center"
-          style={{
-            animation: "fadeUp 1s cubic-bezier(0.2,0.7,0.2,1) 0.8s both",
-          }}
         >
           <Link href="#projects" className="hero-cta">
             <BlackHoleText text="View Work" />{" "}
@@ -70,16 +56,15 @@ export default function Hero() {
             download="Aokigahara_CV.pdf"
             className="hero-cta"
           >
-            <BlackHoleText text="Download CV" />{" "}
-            <span className="arrow">{"\u2193"}</span>
+            <BlackHoleText text="Download CV" />
           </a>
         </div>
       </div>
 
       <div className="flex items-center justify-center relative overflow-hidden max-[900px]:hidden" />
 
-      <div className="absolute bottom-9 left-10 right-10 flex justify-between font-mono text-[10px] tracking-[3px] uppercase text-txt-muted z-[2] max-[900px]:left-5 max-[900px]:right-5 max-[900px]:bottom-5">
-        <div>Cherkasy, Ukraine · Remote</div>
+      <div className="absolute bottom-9 left-10 right-10 flex justify-between font-sans text-[13px] text-txt-muted z-[2] max-[900px]:left-5 max-[900px]:right-5 max-[900px]:bottom-5">
+        <div>Cherkasy, Ukraine</div>
         <div>© 2026</div>
       </div>
     </section>

@@ -1,10 +1,10 @@
 import BlackHoleText from "@/components/BlackHoleText";
 
 const stats = [
-  { value: "2", label: "Commercial Projects" },
-  { value: "6+", label: "Projects Built" },
-  { value: "3", label: "Apps in Production" },
-  { value: "2025", label: "Freelancing Since" },
+  { value: "2", label: "Commercial projects" },
+  { value: "6+", label: "Projects built" },
+  { value: "3", label: "Apps in production" },
+  { value: "2025", label: "Freelancing since" },
 ];
 
 export default function About() {
@@ -14,13 +14,13 @@ export default function About() {
       className="relative py-[140px] px-10 z-[1] max-[900px]:py-[100px] max-[900px]:px-5"
     >
       <div className="section-number">001</div>
-      <div className="section-label reveal">
+      <div className="section-label">
         <BlackHoleText text="About" />
       </div>
       <div
         className="max-w-[1200px] mx-auto items-start grid grid-cols-2 gap-[100px] max-[900px]:flex max-[900px]:flex-col max-[900px]:gap-14"
       >
-        <div className="reveal">
+        <div>
           <h2
             className="font-sans font-bold text-[42px] leading-[0.9] tracking-[-2px] uppercase mb-9 max-[900px]:text-[32px] max-[900px]:tracking-[-1.5px]"
           >
@@ -43,16 +43,16 @@ export default function About() {
           </p>
         </div>
         <div
-          className="reveal grid grid-cols-2 gap-12 max-[900px]:gap-x-6 max-[900px]:gap-y-8 max-[900px]:w-full"
+          className="grid grid-cols-2 gap-12 max-[900px]:gap-x-6 max-[900px]:gap-y-8 max-[900px]:w-full"
         >
           {stats.map(({ value, label }) => (
-            <div key={label} className="border-t border-line pt-6">
+            <div key={label}>
               <div
                 className="font-sans font-extrabold text-[64px] leading-[0.88] tracking-[-3px] text-txt mb-2.5 max-[900px]:text-[clamp(30px,10vw,48px)] max-[900px]:tracking-[-2px]"
               >
                 <BlackHoleText text={value} />
               </div>
-              <div className="font-mono text-[10px] tracking-[3px] uppercase text-txt-muted">
+              <div className="font-sans text-[13px] text-txt-muted">
                 <BlackHoleText text={label} />
               </div>
             </div>

@@ -133,9 +133,8 @@ function CategoryBlock({
 }) {
   return (
     <div className="mb-16 last:mb-0">
-      <div className="flex items-center gap-3 py-5 border-b border-line">
-        <div className="w-1.5 h-1.5 rounded-full bg-accent opacity-50" />
-        <span className="font-mono text-[10px] tracking-[4px] uppercase text-txt-muted">
+      <div className="pb-2">
+        <span className="font-sans text-[15px] text-txt">
           <BlackHoleText text={label} />
         </span>
       </div>
@@ -146,11 +145,11 @@ function CategoryBlock({
             <span className="font-mono text-[13px] tracking-[1px] text-txt-muted opacity-60 block mb-3">
               <BlackHoleText text={card.icon} />
             </span>
-            <div className="font-sans font-bold text-[17px] uppercase text-txt mb-2">
+            <div className="font-sans font-semibold text-[18px] text-txt mb-2">
               <BlackHoleText text={card.name} />
             </div>
             <div
-              className="font-mono text-[11px] leading-[1.6] tracking-[0.3px] mb-4"
+              className="font-sans text-[14px] leading-[1.6]"
               style={{ color: "var(--color-txt-skill-desc)" }}
             >
               {card.desc}
@@ -169,11 +168,8 @@ export default function Skills() {
       className="relative py-[140px] px-10 z-[1] max-[900px]:py-[100px] max-[900px]:px-5"
     >
       <div className="section-number">003</div>
-      <div className="section-label reveal">
-        <BlackHoleText text="Skills" />
-      </div>
       <div className="max-w-[1200px] mx-auto">
-        <div className="reveal mb-20 max-[900px]:mb-12">
+        <div className="mb-20 max-[900px]:mb-12">
           <h2
             className="font-sans font-extrabold leading-[0.9] tracking-[-2px] uppercase mb-6"
             style={{ fontSize: "clamp(44px, 8vw, 110px)" }}
@@ -182,13 +178,13 @@ export default function Skills() {
             <br />
             <BlackHoleText text="STACK" className="text-ghost" />
           </h2>
-          <p className="font-mono text-[13px] text-txt-muted leading-[1.9] max-w-[500px]">
+          <p className="font-sans text-[15px] text-txt-muted leading-[1.7] max-w-[500px]">
             Building production fullstack applications with these technologies.
-            Every one of them is used in real projects.
+            Every tool here is used in the projects below.
           </p>
         </div>
 
-        <div className="reveal">
+        <div>
           <CategoryBlock label="Frontend" cards={frontend} />
           <CategoryBlock label="Backend" cards={backend} />
           <CategoryBlock label="Tooling" cards={tooling} />

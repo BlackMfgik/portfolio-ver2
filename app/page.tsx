@@ -5,7 +5,6 @@ import Skills from "@/components/Skills";
 import Projects from "@/components/Projects";
 import Contact from "@/components/Contact";
 import DesignModeController from "@/components/DesignModeController";
-import ScrollRevealInit from "@/components/ScrollRevealInit";
 import CustomCursor from "@/components/CustomCursor";
 
 export default function Home() {
@@ -13,7 +12,6 @@ export default function Home() {
     <>
       <DesignModeController />
       <CustomCursor />
-      <ScrollRevealInit />
       <main className="relative z-[1]">
         <Hero />
         <About />
@@ -22,7 +20,7 @@ export default function Home() {
         <Projects />
         <Contact />
       </main>
-      <footer className="relative z-[1] py-10 px-10 flex justify-between font-mono text-[10px] tracking-[3px] uppercase text-txt-muted border-t border-line max-[900px]:px-5">
+      <footer className="relative z-[1] py-10 px-10 flex justify-between gap-6 font-sans text-[13px] text-txt-muted max-[900px]:px-5">
         <div>!Aøkigahara (Aokigahara) © 2026</div>
         <div>Built with Next.js</div>
       </footer>
