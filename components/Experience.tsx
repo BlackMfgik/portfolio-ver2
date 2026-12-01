@@ -113,7 +113,7 @@ export default function Experience() {
                   {stack.map((tag) => (
                     <span
                       key={tag}
-                      className="font-mono text-[9px] tracking-[2px] uppercase text-txt-muted px-3 py-2 border border-line rounded-full"
+                      className="font-mono text-[9px] tracking-[2px] uppercase text-txt-muted px-3 py-2 border border-line"
                     >
                       <BlackHoleText text={tag} />
                     </span>
