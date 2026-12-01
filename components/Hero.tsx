@@ -62,16 +62,14 @@ export default function Hero() {
           }}
         >
           <Link href="#projects" className="hero-cta">
-            <BlackHoleText text="View Work" />{" "}
-            <span className="arrow">{"\u2192"}</span>
+            <BlackHoleText text="View Work" />
           </Link>
           <a
             href="/cv/aokigahara-cv.pdf"
             download="Aokigahara_CV.pdf"
             className="hero-cta"
           >
-            <BlackHoleText text="Download CV" />{" "}
-            <span className="arrow">{"\u2193"}</span>
+            <BlackHoleText text="Download CV" />
           </a>
         </div>
       </div>

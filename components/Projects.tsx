@@ -422,7 +422,6 @@ export default function Projects() {
       ref={sectionRef}
       className="relative z-[1] min-h-screen flex flex-col justify-center py-[100px] max-[900px]:py-[80px]"
     >
-      <div className="section-number px-10 max-[900px]:px-5">004</div>
       <div className="section-label reveal px-10 max-[900px]:px-5">
         <BlackHoleText text="Selected Work" />
       </div>

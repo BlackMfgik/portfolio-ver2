@@ -56,7 +56,6 @@ export default function Experience() {
       id="experience"
       className="relative py-[140px] px-10 z-[1] max-[900px]:py-[100px] max-[900px]:px-5"
     >
-      <div className="section-number">002</div>
       <div className="section-label reveal">
         <BlackHoleText text="Experience" />
       </div>

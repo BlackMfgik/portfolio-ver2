@@ -147,20 +147,6 @@ body {
   transition-delay: 0.42s;
 }
 
-.section-number {
-  font-family: var(--font-syne), sans-serif;
-  font-size: 180px;
-  font-weight: 800;
-  line-height: 0.88;
-  letter-spacing: -3px;
-  color: rgba(240, 237, 232, 0.08);
-  position: absolute;
-  top: 40px;
-  right: 40px;
-  pointer-events: none;
-  user-select: none;
-  text-transform: uppercase;
-}
 .section-label {
   font-family: var(--font-dm-mono), monospace;
   font-size: 10px;
@@ -798,16 +784,10 @@ body {
     background-color 0.3s cubic-bezier(0.2, 0.7, 0.2, 1),
     border-color 0.3s cubic-bezier(0.2, 0.7, 0.2, 1);
 }
-.hero-cta .arrow {
-  transition: transform 0.4s ease;
-}
 .hero-cta:hover {
   background: var(--color-txt);
   color: var(--color-bg);
   border-color: var(--color-txt);
-}
-.hero-cta:hover .arrow {
-  transform: translateX(6px);
 }
 
 .projects-viewport {
@@ -1027,12 +1007,6 @@ body {
 }
 
 @media (max-width: 900px) {
-  .section-number {
-    font-size: 100px;
-    top: 20px;
-    right: 20px;
-    letter-spacing: -2px;
-  }
   .section-label {
     margin-bottom: 48px;
   }
